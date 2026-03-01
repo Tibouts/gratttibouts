@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gratt'Tibouts – Chanteur Guitariste</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            color: #222;
+        }
+        header {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+        nav {
+            text-align: center;
+            margin-top: 20px;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1em;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .bio img {
+            width: 200px;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 20px auto;
+        }
+        .bio p {
+            font-size: 1.1em;
+            text-align: center;
+        }
+        .music iframe {
+            display: block;
+            margin: 20px auto;
+            width: 100%;
+            max-width: 500px;
+            height: 150px;
+            border: none;
+        }
+        .shows ul {
+            list-style: none;
+            padding: 0;
+        }
+        .shows li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        .contact a {
+            color: #111;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            background: #111;
+            color: #ddd;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Gratt'Tibouts</h1>
+    <p>Chanteur · Guitariste · Performance Live</p>
+    <nav>
+        <a href="#bio">Bio</a>
+        <a href="#music">Musique</a>
+        <a href="#shows">Concerts</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="bio" class="bio">
+    <img src="photo-gratt-tibouts.jpg" alt="Photo de Gratt'Tibouts">
+    <h2>À propos</h2>
+    <p>Gratt'Tibouts est un chanteur guitariste passionné, interprétant des reprises et compositions qui mêlent énergie, émotion et créativité. Sur scène, il capte l'attention dès les premières notes.</p>
+</section>
+
+<section id="music" class="music">
+    <h2>Écoute</h2>
+    <!-- Exemples d’intégration Spotify/YouTube -->
+    <iframe src="https://open.spotify.com/embed/track/TON_TRACK_ID"></iframe>
+    <iframe src="https://www.youtube.com/embed/TA_VIDEO_ID"></iframe>
+</section>
+
+<section id="shows" class="shows">
+    <h2>Dates & Lieux</h2>
+    <ul>
+        <li>📅 14 Mars 2026 – Le Bar Enchanté – Paris (75)</li>
+        <li>📅 28 Mars 2026 – La Scène Libre – Lille (59)</li>
+        <li>📅 11 Avril 2026 – Café Blues – Roubaix (59)</li>
+    </ul>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>📍 Adresse de scène : <a href="https://maps.app.goo.gl/eNd1WsfyEP821MRK7" target="_blank">Voir l'emplacement</a></p>
+    <p>📧 Email : <a href="mailto:booking@gratttibouts.com">booking@gratttibouts.com</a></p>
+    <p>📱 Réseaux : 
+        <a href="https://facebook.com/gratttibouts">Facebook</a> · 
+        <a href="https://instagram.com/gratttibouts">Instagram</a>
+    </p>
+</section>
+
+<footer>
+    &copy; 2026 Gratt'Tibouts • Tous droits réservés
+</footer>
+
+</body>
+</html>
